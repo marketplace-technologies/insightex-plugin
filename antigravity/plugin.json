@@ -1,0 +1,14 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "insightex",
+  "displayName": "INSIGHTEX",
+  "version": "1.0.0",
+  "description": "Startup news, funding rounds, grants, accelerators, deals, events, investors and AI tools.",
+  "logo": "assets/icon.png",
+  "author": { "name": "INSIGHTEX" },
+  "suggestedPrompts": [
+    "What is in today's INSIGHTEX Daily Brief?",
+    "Find grants for an AI startup in the US.",
+    "Which startups raised money this week?"
+  ]
+}

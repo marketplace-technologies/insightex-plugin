@@ -1,0 +1,11 @@
+{
+  "name": "insightex",
+  "version": "1.0.0",
+  "description": "Startup news, funding rounds, grants, accelerators, deals, events, investors and AI tools.",
+  "mcpServers": {
+    "insightex": {
+      "type": "http",
+      "url": "https://www.insightex.si/api/mcp?client=gemini"
+    }
+  }
+}

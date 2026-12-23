@@ -1,0 +1,79 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "insightex",
+  "version": "1.0.0",
+  "description": "Startup news, funding rounds, grants, accelerators, deals, events, investors and AI tools.",
+  "author": { "name": "INSIGHTEX", "email": "hello@insightex.si", "url": "https://www.insightex.si" },
+  "homepage": "https://www.insightex.si/ai-assistants",
+  "repository": "https://github.com/marketplace-technologies/insightex-plugin",
+  "license": "MIT",
+  "keywords": ["startups", "funding", "grants", "accelerators", "market-intelligence", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "INSIGHTEX",
+        "shortDescription": "Startup news, grants, funding",
+        "longDescription": "Look up startup and AI news, the Daily Brief, funding rounds, grants, accelerators, startup deals, events, investors, companies and AI tools on INSIGHTEX. For founders, investors and operators. Every tool is read-only and needs no sign-in. Answers are short summaries with a link to the INSIGHTEX page, not full articles.",
+        "developerName": "INSIGHTEX",
+        "category": "Productivity",
+        "capabilities": ["Read"],
+        "websiteURL": "https://www.insightex.si",
+        "supportURL": "https://www.insightex.si/contact",
+        "privacyPolicyURL": "https://www.insightex.si/privacy",
+        "termsOfServiceURL": "https://www.insightex.si/terms",
+        "defaultPrompt": [
+          "What is in today's INSIGHTEX Daily Brief?",
+          "Find grants for an AI startup in the US.",
+          "Which startups raised money this week?"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Read the latest Daily Brief",
+              "prompt": "What is in today's INSIGHTEX Daily Brief?",
+              "tools_triggered": "daily_brief",
+              "expected_behavior": "List the stories of the latest Daily Brief with its date and a link for each story."
+            },
+            {
+              "description": "Find grants by country and topic",
+              "prompt": "Find grants for an AI startup in the US.",
+              "tools_triggered": "find_funding",
+              "expected_behavior": "List open grants for the US with the provider, the deadline when there is one, and a link."
+            },
+            {
+              "description": "Find accelerators by region",
+              "prompt": "Which accelerators in Europe can I apply to?",
+              "tools_triggered": "find_programs",
+              "expected_behavior": "List accelerator programs in Europe with their application status and a link."
+            },
+            {
+              "description": "Find upcoming events by topic",
+              "prompt": "Which fintech events are coming up?",
+              "tools_triggered": "find_events",
+              "expected_behavior": "List upcoming fintech events with dates, country and a link."
+            },
+            {
+              "description": "List recent funding rounds",
+              "prompt": "Which startups raised money this week?",
+              "tools_triggered": "funding_rounds",
+              "expected_behavior": "List companies with rounds announced in the last seven days, with the amount when it is known."
+            }
+          ],
+          "negative": [
+            { "description": "Creative writing", "prompt": "Write a poem about the sea." },
+            { "description": "Weather", "prompt": "What is the weather in Boston today?" },
+            { "description": "Stock price", "prompt": "What is Apple's share price right now?" }
+          ]
+        },
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "First release: 13 read-only tools for startup news, funding, grants, accelerators, deals, events, investors, companies and AI tools."
+      }
+    }
+  }
+}

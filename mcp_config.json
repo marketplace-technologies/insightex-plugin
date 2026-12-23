@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "insightex": { "serverUrl": "https://www.insightex.si/api/mcp?client=antigravity" }
+  }
+}

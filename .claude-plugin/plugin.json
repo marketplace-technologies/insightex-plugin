@@ -1,0 +1,14 @@
+{
+  "name": "insightex",
+  "displayName": "INSIGHTEX",
+  "version": "1.0.0",
+  "description": "Startup news, funding rounds, grants, accelerators, deals, events, investors and AI tools.",
+  "author": { "name": "INSIGHTEX", "email": "hello@insightex.si", "url": "https://www.insightex.si" },
+  "homepage": "https://www.insightex.si/ai-assistants",
+  "repository": "https://github.com/marketplace-technologies/insightex-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.insightex.si/privacy",
+  "mcpServers": {
+    "insightex": { "type": "http", "url": "https://www.insightex.si/api/mcp?client=claude" }
+  }
+}

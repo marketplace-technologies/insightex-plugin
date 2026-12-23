@@ -1,0 +1,11 @@
+{
+  "name": "insightex",
+  "owner": { "name": "INSIGHTEX", "email": "hello@insightex.si" },
+  "plugins": [
+    {
+      "name": "insightex",
+      "source": "./",
+      "description": "Startup news, funding rounds, grants, accelerators, deals, events, investors and AI tools."
+    }
+  ]
+}
