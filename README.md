@@ -28,6 +28,8 @@ GitHub Copilot CLI:
 copilot plugin install marketplace-technologies/insightex-plugin
 ```
 
+Kiro: [Add to Kiro](https://kiro.dev/launch/mcp/add?name=insightex&config=%7B%22url%22%3A%22https%3A%2F%2Fwww.insightex.si%2Fapi%2Fmcp%22%7D)
+
 Claude, ChatGPT, Codex, Cursor and other assistants: [www.insightex.si/ai-assistants](https://www.insightex.si/ai-assistants)
 
 ## Try asking
