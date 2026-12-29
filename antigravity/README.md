@@ -33,7 +33,7 @@ Claude, ChatGPT, Codex, Cursor and other assistants: [www.insightex.si/ai-assist
 ## Try asking
 
 - What is in today's INSIGHTEX Daily Brief?
-- Find grants for an AI startup in the US.
+- Find grants for a startup in the US.
 - Which accelerators in Europe can I apply to?
 - Which startups raised money this week?
 

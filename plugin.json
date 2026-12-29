@@ -23,7 +23,7 @@
         "termsOfServiceURL": "https://www.insightex.si/terms",
         "defaultPrompt": [
           "What is in today's INSIGHTEX Daily Brief?",
-          "Find grants for an AI startup in the US.",
+          "Find grants for a startup in the US.",
           "Which startups raised money this week?"
         ],
         "composerIcon": "./assets/icon.png",
@@ -40,7 +40,7 @@
             },
             {
               "description": "Find grants by country and topic",
-              "prompt": "Find grants for an AI startup in the US.",
+              "prompt": "Find grants for a startup in the US.",
               "tools_triggered": "find_funding",
               "expected_behavior": "List open grants for the US with the provider, the deadline when there is one, and a link."
             },
